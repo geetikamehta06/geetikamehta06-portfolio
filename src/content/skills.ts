@@ -7,7 +7,20 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "AI & GenAI",
-    items: ["LangChain", "Prompt Engineering", "FastAPI", "LLM APIs"],
+    items: [
+      "LangChain",
+      "Prompt Engineering",
+      "FastAPI",
+      "LLM APIs",
+      "Claude",
+      "SDLC",
+      "GitHub Copilot",
+      "SPEK Kit",
+      "Agentic AI",
+      "MCP",
+      "Langfuse",
+      "LangGraph",
+    ],
   },
   {
     title: "Web",
